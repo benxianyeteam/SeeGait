@@ -46,7 +46,7 @@ model_cfg:
   t_kernel_size: 9
   mask: false
   Backbone:
-    mode: 3d
+    mode: p3d
     in_channels: 1
     layers:
       - 1
