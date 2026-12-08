@@ -47,12 +47,14 @@ CUDA_VISIBLE_DEVICES=0,1,2,3 python -m torch.distributed.launch --master_port=29
 If this repository is helpful for your research, please consider citing our paper:
 
 ```
-@article{seegait2025,
-  title={SeeGait: Synergistic Co-evolving Representations for Multimodal Gait Recognition via Hierarchical Multi-Stage Fusion},
-  author={Author1 and Author2 and Author3 and Author4},
-  journal={IEEE Transactions on Information Forensics and Security},
-  note={Accepted for publication, full citation information will be updated soon},
-  year={2025}
+@article{du2026seegait,
+  author  = {Du, Hanyue and Ben, Xianye and Lu, Xiankai and Xu, Zunxiao and Gao, Qingshuo and Wu, Qiang},
+  title   = {{SeeGait}: Synergistic Co-Evolving Representations for Multimodal Gait Recognition via Hierarchical Multi-Stage Fusion},
+  journal = {IEEE Transactions on Information Forensics and Security},
+  year    = {2026},
+  volume  = {21},
+  pages   = {3630--3645},
+  doi     = {10.1109/TIFS.2026.3678367}
 }
 ```
 
